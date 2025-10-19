@@ -1,0 +1,9 @@
+streamlit
+agno
+lancedb
+pandas
+numpy
+pyarrow
+huggingface-hub
+transformers
+torch
